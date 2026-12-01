@@ -1,0 +1,278 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+body {
+    background-color: #090B20;
+}
+
+.bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: -999;
+    
+}
+
+.bg img {
+    width: 100%;
+}
+
+.home img {
+    width: 100%;
+}
+.about {
+    position: relative;
+    padding-left: 250px;
+    z-index: 1;
+    text-align: left;
+}
+.about h1, .experience h1, .skills h1, .language h1, .contact h1{
+    color: #FFFFE6;
+    font-size: 43.4pt;
+}
+.about_content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.about_txt p {
+    width: 400px;
+    color: #FFFFE6;
+    font-size: 13.4pt;
+}
+.about_content img{
+    height: 300px;
+    padding-left: 250px;
+}
+.about_img img{
+    padding-top: 100px;
+    height: 180px;
+}
+
+.experience{
+    position: relative;
+    padding-top: 200px;
+    padding-left: 250px;
+    z-index: 1;
+    text-align: left;
+}
+
+.experience p {
+    width: 550px;
+    margin: 5px;
+    color: #FFFFE6;
+    font-size: 14pt;
+}
+.content {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    position: relative;
+    padding-left: 250px;
+    z-index: 1;
+    text-align: left;
+}
+
+.skills{
+    width: 50%;
+}
+
+.skills p{
+    width: 200px;
+    margin: 5px;
+    color: #FFFFE6;
+    font-size: 14pt;
+}
+
+.skills h2{
+    width: 250px;
+    margin: 5px;
+    color: #FFFFE6;
+    font-size: 18pt;
+    font-weight: bold;
+}
+
+.language{
+    width: 50%;
+}
+
+.language h2{
+    width: 250px;
+    margin: 5px;
+    color: #FFFFE6;
+    font-size: 18pt;
+}
+
+.NCREE, .BollerTech, .XRLAB{
+    position: relative;
+    padding-top: 200px;
+    padding-left: 100px;
+    z-index: 1;
+    text-align: left;
+}
+
+.product{
+    margin: 0px;
+    color: #FFFFE6;
+    font-size: 18pt;
+}
+
+.companytitle{
+    margin: 0px;
+    color: #FFFFE6;
+    font-size: 32pt;
+}
+
+.maintance, .digitalTwin ,.hot168{
+    display: flex;
+    justify-content: center; /* 水平置中 */
+    align-items: center;     /* 垂直置中 */
+}
+.container {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.maintance img{
+    width: 95%;
+    transform: translateX(-50px);
+}
+
+.digitalTwin {
+    position: relative;
+    width: 100%;
+}
+
+.twin-pic , .hot168-pic{
+    width: 95%;
+    transform: translateX(-50px);
+    display: block;
+}
+
+.youtube-pic {
+    position: absolute;
+    width: 60px;
+    top: 65%;
+    left: 45%;
+    cursor: pointer;
+}
+
+.apple-pic {
+    position: absolute;
+    top: 75%;
+    left: 40%;
+    cursor: pointer;
+}
+
+.google-pic {
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    cursor: pointer;
+}
+
+.container > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container img {
+    width: 50%;
+}
+
+.container h3{
+    color: #FFFFE6;
+    font-size: 14pt;
+    font-weight: bold;
+}
+
+.container p{
+    color: #E8E5F5;
+    font-size: 14pt;
+}
+
+.project-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.project-info button {
+    color: #E8E5F5;
+    background-color: #A99AEF;
+    padding: 10px 20px;          
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;             
+    transition: all 0.2s ease;
+}
+
+.modal {
+    background: #17172D;
+    color: #E8E5F5;
+
+    border: 1px solid #514A76;
+    border-radius: 16px;
+
+    padding: 32px;
+    width: min(750px, 90vw);
+
+    box-shadow: 0 16px 50px #0008;
+}
+
+.modal img {
+    width: 50px;
+}
+.modal::backdrop {
+    background: #000B;
+    backdrop-filter: blur(4px);
+}
+
+.close-btn {
+    background: transparent;
+    color: #A99AEF;
+    border: none;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;;
+}
+
+.project-img img{
+    width: 200px;
+}
+
+.contact{
+    position: relative;
+    padding-top: 100px;
+    padding-left: 100px;
+    z-index: 1;
+    text-align: left;
+}
+
+.contact-me-grid {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.contact-me-grid img{
+    width:100px;
+    object-fit: contain;
+}
+
+.contact-me-grid p{
+    margin: 0;
+    color: #E8E5F5;
+    font-size: 14pt;
+    text-align: center;
+    align-items: center;
+}
